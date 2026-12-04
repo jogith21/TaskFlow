@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "A modern, responsive productivity dashboard and to-do list web application with local storage persistence, smart filtering, and priority tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
