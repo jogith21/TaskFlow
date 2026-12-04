@@ -49,3 +49,6 @@ Open the local URL displayed in the terminal to use the application.
 
 ## Purpose
 The project was developed to demonstrate React-based web development, task management functionality, and browser Local Storage.
+
+## Git Practice
+This section demonstrates Git branching and merging.
